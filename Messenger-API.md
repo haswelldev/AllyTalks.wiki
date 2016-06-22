@@ -62,5 +62,31 @@ Responses as **ErrorMessage** or
 
 ***
 
-### 
+##### Regular messager:
+
+###### Message [client -> server]:
+
+```
+{
+    "type":"message",
+    "receiver":"that_guy_you_may_know",
+    "message" : "hello friend",
+    "token" : "your_token"
+}
+```
+
+Responses with **ErrorMessage** or no response.
+
+`that_guy_you_may_know` will receive it as:
+
+###### Message [client -> server]:
+
+```
+{
+    "type":"message",
+    "sender":"that_guy_you_may_know",
+    "message" : "hello friend"
+}
+```
+
 
