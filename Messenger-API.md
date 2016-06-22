@@ -1,0 +1,66 @@
+##### Requests:
+
+###### Auth:
+
+* path: `allytalks.loc/auth`
+* method: `post`
+* data: 
+```
+login : string
+password : string
+```
+* returns `token: string` or [JsonException](https://github.com/421p/AllyTalks/wiki/JsonException)
+
+_token is used to recognize client. new token on each login_
+
+***
+
+##### Messages:
+_all messages should be sent dirrectly to the websocket server, `ws://127.0.0.1:7777` in vagrant box_
+
+##### Service messages:
+
+Client may send some messages to the serivce (means _server_) and receive messages on errors or non human-to-human events.
+
+***
+
+###### Error message [server->client] :
+
+```
+{
+    "type":"error",
+    "receiver":"service",
+    "message" : "something goes wrong"
+}
+```
+
+Used as response for all errors.
+
+***
+
+###### Auth [client -> server]:
+
+```
+{
+    "type":"auth",
+    "receiver":"service",
+    "token" : "your_token"
+}
+```
+Used for adding client to `OnlineClientsCollection` ( just sets you online )
+Responses as **ErrorMessage** or
+
+###### Auth [server -> client]:
+
+```
+{
+    "type":"auth",
+    "sender":"service",
+    "message" : "success"
+}
+```
+
+***
+
+### 
+
