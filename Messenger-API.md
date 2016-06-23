@@ -2,7 +2,7 @@
 
 ###### Auth:
 
-* path: `allytalks.loc/auth`
+* path: `/api/auth`
 * method: `post`
 * data: 
 ```
