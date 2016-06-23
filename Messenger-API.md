@@ -15,6 +15,21 @@ _token is used to recognize client. new token on each login_
 
 ***
 
+###### Register:
+
+* path: `/api/register`
+* method: `post`
+* data: 
+```
+login : string
+password : string
+email : string
+nickname : string
+```
+* returns `token: string` if success or [JsonException](https://github.com/421p/AllyTalks/wiki/JsonException)
+
+***
+
 ##### Messages:
 _all messages should be sent dirrectly to the websocket server, `ws://127.0.0.1:7777` in vagrant box_
 
