@@ -99,7 +99,7 @@ Responses with **ErrorMessage** or no response.
 ```
 {
     "type":"message",
-    "sender":"that_guy_you_may_know",
+    "sender":"that_guy_who_are_you",
     "message" : "hello friend"
 }
 ```
